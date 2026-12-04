@@ -25,7 +25,13 @@
     .primary{background:var(--green);color:#071006;border-color:var(--green)}.secondary:hover{border-color:var(--green);color:var(--green)}
     .art{min-height:370px;border:1px solid #36532b;border-radius:24px;background:linear-gradient(145deg,#172315,#090d09 65%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:28px}
     .art:before{content:"";position:absolute;width:310px;height:310px;border:1px solid #8cff3544;border-radius:50%;box-shadow:0 0 80px #76ff2022}
-    .coin{position:relative;width:min(270px,75%);aspect-ratio:1;border-radius:50%;border:5px solid var(--green);background:radial-gradient(circle at 35% 30%,#3b6127,#101a0e 65%);display:grid;place-items:center;box-shadow:0 0 55px #8cff3533}
+    .coin img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
     .coin strong{font-size:clamp(2rem,5vw,3.8rem);letter-spacing:-.08em;color:var(--green);text-shadow:0 4px 20px #000}
     .coin small{position:absolute;bottom:22%;font-weight:900;letter-spacing:.22em;font-size:.62rem}
     section{padding:72px 0;border-top:1px solid var(--line)}h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;letter-spacing:-.05em;margin:10px 0 18px}
